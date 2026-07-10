@@ -1,0 +1,228 @@
+[
+  {
+    "interestRate": 0.035,
+    "minimumBalance": 1000.0,
+    "withdrawalLimit": 3,
+    "withdrawalCount": 0,
+    "interest": 0.0,
+    "intCount": 0,
+    "accountNumber": "ACC001",
+    "accountHolderName": "John Doe",
+    "balance": 5000.0,
+    "dateOpened": "2026-07-02",
+    "accountStatus": "ACTIVE",
+    "status": false,
+    "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+    "type": "savings",
+    "count": 0
+  },
+  {
+    "interestRate": 0.045,
+    "minimumBalance": 500.0,
+    "withdrawalLimit": 5,
+    "withdrawalCount": 0,
+    "interest": 0.0,
+    "intCount": 0,
+    "accountNumber": "ACC002",
+    "accountHolderName": "Jane Smith",
+    "balance": 12000.0,
+    "dateOpened": "2026-07-02",
+    "accountStatus": "ACTIVE",
+    "status": false,
+    "passwordHash": "a035baf76a984da32eddaadf4b07af343da61e2810d45306e6fb6c5fe68aeeaf",
+    "type": "savings",
+    "count": 0
+  },
+  {
+    "interestRate": 0.035,
+    "minimumBalance": 1000.0,
+    "withdrawalLimit": 3,
+    "withdrawalCount": 1,
+    "interest": 297.5,
+    "intCount": 1,
+    "lastInterestDate": "2026-07-10",
+    "lastResetDate": "2026-07-10",
+    "accountNumber": "ACC003",
+    "accountHolderName": "Sipho Ndlovu",
+    "balance": 8000.5,
+    "dateOpened": "2026-07-02",
+    "accountStatus": "ACTIVE",
+    "status": false,
+    "passwordHash": "91bb5d94c5b3350a7c78f056eb0550caaf94d90afcf45cfac9d74cf4cae0ee9b",
+    "type": "savings",
+    "count": 4,
+    "transactions": [
+      {
+        "transactionId": "INT001",
+        "transactionType": "INTEREST EARNED ",
+        "amount": 297.5,
+        "dateTime": "2026-07-10T23:08:00.334909800",
+        "description": "Monthly interest applied",
+        "balanceAfter": 8797.5
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 20.0,
+        "dateTime": "2026-07-10T23:08:30.680127100",
+        "description": "Deposit",
+        "balanceAfter": 8817.5
+      },
+      {
+        "transactionId": "00SAW2",
+        "transactionType": "WITHDRAWAL",
+        "amount": 20.0,
+        "dateTime": "2026-07-10T23:08:33.072300700",
+        "description": "Savings Withdrawal",
+        "balanceAfter": 8797.5
+      },
+      {
+        "transactionId": "00SAW3",
+        "transactionType": "WITHDRAWAL",
+        "amount": 97.0,
+        "dateTime": "2026-07-10T23:12:03.105760700",
+        "description": "Savings Withdrawal",
+        "balanceAfter": 8700.5
+      },
+      {
+        "transactionId": "00SAW4",
+        "transactionType": "WITHDRAWAL",
+        "amount": 700.0,
+        "dateTime": "2026-07-10T23:22:56.306629500",
+        "description": "Savings Withdrawal",
+        "balanceAfter": 8000.5
+      }
+    ]
+  },
+  {
+    "overdraftLimit": 2000.0,
+    "monthlyFee": 50.0,
+    "overDrawn": false,
+    "balanceAfter": 0.0,
+    "fee": 0,
+    "accountNumber": "ACC004",
+    "accountHolderName": "Thabo Mokoena",
+    "balance": 15000.0,
+    "dateOpened": "2026-07-02",
+    "accountStatus": "ACTIVE",
+    "status": false,
+    "passwordHash": "a7360082b34900b1319e4e7959fbe781dcfe84a179242ec86f2f583988160aba",
+    "type": "current",
+    "count": 0
+  },
+  {
+    "overdraftLimit": 1500.0,
+    "monthlyFee": 75.0,
+    "overDrawn": false,
+    "balanceAfter": 8625.0,
+    "deductDate": "2026-07-10",
+    "fee": 1,
+    "accountNumber": "ACC005",
+    "accountHolderName": "Ayanda Dlamini",
+    "balance": 9425.0,
+    "dateOpened": "2026-07-02",
+    "accountStatus": "ACTIVE",
+    "status": false,
+    "passwordHash": "e168872d43ac148e66739675fed708bb690c6f2a980a87623d2f098b903ff189",
+    "type": "current",
+    "count": 1,
+    "transactions": [
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 300.0,
+        "dateTime": "2026-07-02T13:28:29.358748300",
+        "description": "Deposit",
+        "balanceAfter": 9300.0
+      },
+      {
+        "transactionId": "00CAW2",
+        "transactionType": "WITHDRAWAL",
+        "amount": 1600.0,
+        "dateTime": "2026-07-02T13:28:48.010002600",
+        "description": "Current Account Withdrawal",
+        "balanceAfter": 7700.0
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 900.0,
+        "dateTime": "2026-07-02T13:35:11.869730200",
+        "description": "Deposit",
+        "balanceAfter": 8600.0
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 1000.0,
+        "dateTime": "2026-07-02T13:35:29.620375600",
+        "description": "Deposit",
+        "balanceAfter": 9600.0
+      },
+      {
+        "transactionId": "00CAW2",
+        "transactionType": "WITHDRAWAL",
+        "amount": 1000.0,
+        "dateTime": "2026-07-02T13:35:31.730368200",
+        "description": "Current Account Withdrawal",
+        "balanceAfter": 8600.0
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 400.0,
+        "dateTime": "2026-07-02T13:41:28.356062200",
+        "description": "Deposit",
+        "balanceAfter": 9000.0
+      },
+      {
+        "transactionId": "FEE001",
+        "transactionType": "MONTHLY FEE ",
+        "amount": 75.0,
+        "dateTime": "2026-07-10T23:05:18.878290",
+        "description": "Monthly Fee Deduction.",
+        "balanceAfter": 8925.0
+      },
+      {
+        "transactionId": "00CAW2",
+        "transactionType": "WITHDRAWAL",
+        "amount": 300.0,
+        "dateTime": "2026-07-10T23:07:04.502117100",
+        "description": "Current Account Withdrawal",
+        "balanceAfter": 8625.0
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 200.0,
+        "dateTime": "2026-07-10T23:07:19.033947900",
+        "description": "Deposit",
+        "balanceAfter": 8825.0
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 200.0,
+        "dateTime": "2026-07-10T23:07:20.306167300",
+        "description": "Deposit",
+        "balanceAfter": 9025.0
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 200.0,
+        "dateTime": "2026-07-10T23:07:20.529690100",
+        "description": "Deposit",
+        "balanceAfter": 9225.0
+      },
+      {
+        "transactionId": "00DEP1",
+        "transactionType": "DEPOSIT",
+        "amount": 200.0,
+        "dateTime": "2026-07-10T23:07:22.644062100",
+        "description": "Deposit",
+        "balanceAfter": 9425.0
+      }
+    ]
+  }
+]
